@@ -22,7 +22,7 @@ in requirements.txt you need the package for browser control class
 
     `def handle_things(self, message):`
         `# start/restart webbrowser if it is open (optionally)`
-        `self.browser.start_browser()`
+        `# self.browser.start_browser()`
         `self.browser.reset_elements()`
         `url = self.browser.get_current_url()`
         `if "www.cleverbot.com" not in url:`
@@ -40,5 +40,3 @@ in requirements.txt you need the package for browser control class
                                      `special=True)`
          `# clean the used elements for this session`
         `self.browser.reset_elements()`
-        `# optionally close the browser`
-        `self.browser.close_browser()`
