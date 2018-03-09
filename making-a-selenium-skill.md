@@ -40,3 +40,9 @@ in requirements.txt you need the package for browser control class
                                      `special=True)`
          `# clean the used elements for this session`
         `self.browser.reset_elements()`
+`    def shutdown(self):`
+
+        `# shutdown the browser to properly remove the messagebus listeners`
+        `self.browser.shutdown()`
+        `self.browser = None`
+        `super(SeleniumCleverbotSkill, self).shutdown()`
